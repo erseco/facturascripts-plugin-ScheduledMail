@@ -61,18 +61,21 @@
         "referencia": "SERV-DEV",
         "descripcion": "Desarrollo de software",
         "precio": 75.00,
+        "nostock": true,
         "_unique": "referencia"
       },
       {
         "referencia": "SERV-CONSUL",
         "descripcion": "Consultoría y formación",
         "precio": 80.00,
+        "nostock": true,
         "_unique": "referencia"
       },
       {
         "referencia": "SERV-HOSTING",
         "descripcion": "Hosting, dominios y SSL",
         "precio": 9.99,
+        "nostock": true,
         "_unique": "referencia"
       }
     ]
