@@ -1,11 +1,10 @@
 # ScheduledMail para FacturaScripts
 
-[![codecov](https://codecov.io/gh/erseco/facturascripts-plugin-ScheduledMail/branch/main/graph/badge.svg)](https://codecov.io/gh/erseco/facturascripts-plugin-ScheduledMail)
-
-<a href="https://erseco.github.io/facturascripts-playground/?blueprint=https%3A%2F%2Fraw.githubusercontent.com%2Ferseco%2Ffacturascripts-plugin-ScheduledMail%2Frefs%2Fheads%2Fmain%2Fblueprint.json">
-  <img src="https://raw.githubusercontent.com/erseco/facturascripts-playground/main/ogimage.png" alt="Prueba ScheduledMail en tu navegador" width="220">
-</a><br>
-<small><a href="https://erseco.github.io/facturascripts-playground/?blueprint=https%3A%2F%2Fraw.githubusercontent.com%2Ferseco%2Ffacturascripts-plugin-ScheduledMail%2Frefs%2Fheads%2Fmain%2Fblueprint.json">Pruébalo en tu navegador</a></small>
+[![Probar en Playground](https://img.shields.io/badge/Playground-Probar%20ahora-007bff)](https://erseco.github.io/facturascripts-playground/?blueprint=https%3A%2F%2Fraw.githubusercontent.com%2Ferseco%2Ffacturascripts-plugin-ScheduledMail%2Frefs%2Fheads%2Fmain%2Fblueprint.json)
+[![Versión](https://img.shields.io/github/v/release/erseco/facturascripts-plugin-ScheduledMail?label=versi%C3%B3n)](https://github.com/erseco/facturascripts-plugin-ScheduledMail/releases/latest)
+[![CI](https://github.com/erseco/facturascripts-plugin-ScheduledMail/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/erseco/facturascripts-plugin-ScheduledMail/actions/workflows/ci.yml)
+[![Cobertura](https://codecov.io/gh/erseco/facturascripts-plugin-ScheduledMail/branch/main/graph/badge.svg)](https://codecov.io/gh/erseco/facturascripts-plugin-ScheduledMail)
+[![FacturaScripts mínimo](https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fraw.githubusercontent.com%2Ferseco%2Ffacturascripts-plugin-ScheduledMail%2Fmain%2Ffacturascripts.ini&search=min_version%5Cs*%3D%5Cs*(%5B%5Cd.%5D%2B)&replace=%E2%89%A5%20%241&label=FacturaScripts&color=007bff)](https://facturascripts.com)
 
 Programa el envío de emails desde el formulario de envío habitual de FacturaScripts. Elige una fecha y hora futura y el email se encola y se entrega más tarde mediante la cola de trabajos nativa (cron), en lugar de enviarse al instante.
 
