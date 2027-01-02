@@ -1,8 +1,8 @@
 # AGENTS.md — Instructions for coding agents
 
 This is the authoritative instruction file for any coding agent working in this repository.
-Other agent files (`CLAUDE.md`, `GEMINI.md`, `.github/copilot-instructions.md`) should defer
-to this one.
+`CLAUDE.md` and `GEMINI.md` only import it and `.github/copilot-instructions.md` only links to it:
+add new instructions here.
 
 ## Project overview
 
@@ -25,6 +25,8 @@ Compatibility: **FacturaScripts 2025.7+**, **PHP 8.1+**, **PSR-12**.
 - **Keep it compatible with the plugin template** structure and conventions used across the
   author's other FacturaScripts plugins (QuickCreate, CommandPalette, PdfFileNamer, AiScan).
 - Prefer **small, maintainable changes**. Avoid overengineering and unnecessary dependencies.
+- Keep existing behavior unless the task asks to change it, and update the tests when you change
+  covered behavior. Never leave tests failing or skipped.
 - **Translations**: every user-facing string goes through `trans()` / `Tools::lang()->trans()`
   with keys defined in `Translation/en_EN.json` and `Translation/es_ES.json`. Do not hardcode
   Spanish-only text.
